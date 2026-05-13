@@ -1,10 +1,11 @@
-# config/routes.rb
 Rails.application.routes.draw do
+  get 'static_pages/home'
+
   root 'static_pages#home'
 
+  get '/auth/:provider/callback', to: 'sessions#create' 
+
   get 'users/index'
-  
-  resources :tweets, only: [:create, :destroy]
 
   get '/logout', to: 'sessions#destroy', as: :logout
 
