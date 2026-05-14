@@ -29,9 +29,6 @@ class SessionsController < ApplicationController
             redirect_to root_url 
         end 
     end
-
-end 
-
     def destroy
         log_out if logged_in? 
         flash[:success] = 'ログアウトしました' 
