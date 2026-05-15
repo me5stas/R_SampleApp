@@ -1,0 +1,7 @@
+<%= render 'layouts/tweet',tweet: @tweet %> 
+
+<h4>reply</h4> 
+
+<%@replies.each do |reply|%> 
+    <%= render 'layouts/tweet',tweet: reply %> 
+<%end%>

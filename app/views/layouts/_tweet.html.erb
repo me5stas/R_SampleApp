@@ -4,4 +4,12 @@
 <% if tweet.user_id==current_user.id %>
     <%= link_to '削除', "/tweets/#{tweet.id}", method: :delete %>
 <% end %>
+
+<hr> 
+
+<% if tweet.user_id==current_user.id %> 
+    <span><%= link_to '削除', "/tweets/#{tweet.id}", method: :delete %></span> 
+<% end %> 
+<span><%=link_to "reply(#{tweet.reply_tweets.length})","/tweets/#{tweet.id}"%></span> 
+
 <hr> 

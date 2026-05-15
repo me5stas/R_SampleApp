@@ -21,4 +21,8 @@ Rails.application.routes.draw do
 
   get '/:nickname/followings', to:'users#show_followings' 
 
+  resources :tweets, only:[:create,:destroy,:show]
+
+  post '/tweets/reply'
+  
 end
