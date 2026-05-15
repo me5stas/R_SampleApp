@@ -1,0 +1,20 @@
+<h4><%=@user.name%>@<%=@user.nickname%>のフォロワー</h4> 
+
+<%@followers.each do |follower|%>
+
+    <div>
+        <%=image_tag follower.image, size:"60x60"%><%= link_to "#{follower.name}@#{follower.nickname}", "/#{follower.nickname}"%>
+        <%if @user.followings.include?(follower)%><span>フォロー中</span><%end%>
+    </div> 
+
+<%end%>
+
+<h4><%=@user.name%>@<%=@user.nickname%>がフォロー中</h4> 
+
+<%@followings.each do |following|%> 
+
+    <div> 
+        <%=image_tag following.image, size:"60x60"%><%= link_to "#{following.name}@#{following.nickname}", "/#{following.nickname}"%> 
+    </div> 
+
+<%end%> 

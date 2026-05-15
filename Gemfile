@@ -42,7 +42,7 @@ gem "image_processing", "~> 1.2"
 
 gem 'dotenv-rails'
 gem 'omniauth'
-gem 'omniauth-twitter'
+gem 'omniauth-twitter', github: 'arunagw/omniauth-twitter'
 
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
